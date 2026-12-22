@@ -1,0 +1,12 @@
+# Packaging metadata only: LeRobot finds plugins by the names of installed
+# distributions. The package itself is copied from Software/Lerobot.
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lerobot_teleoperator_soft_continum_9"
+version = "0.0.0"
+
+[tool.setuptools]
+packages = ["lerobot_teleoperator_soft_continum_9"]
